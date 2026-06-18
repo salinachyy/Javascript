@@ -1,0 +1,65 @@
+<html>
+<head>
+    <title>Operators</title>
+</head>
+<body>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <p id="demo4"></p>
+    <p id="demo5"></p>
+    <p id="demo6"></p>
+    <p id="demo7"></p>
+    <p id="demo8"></p>
+    <p id="demo9"></p>
+    <p id="demo10"></p>
+    <p id="demo11"></p>
+    <script>
+        var x = 10;
+        x += 5;
+        document.getElementById("demo1").innerHTML = x;
+        var y = 5;
+        y **= 3;/*y^3*/
+        document.getElementById("demo2").innerHTML = y;
+
+        var z=10;
+        z-=1;
+        document.getElementById("demo3").innerHTML=z;
+        var a=10;
+        a/=5;
+        document.getElementById("demo4").innerHTML=a;
+
+        var b=9;
+        document.getElementById("demo5").innerHTML=(b==1);
+        document.getElementById("demo6").innerHTML=(b!=7);
+        document.getElementById("demo7").innerHTML=(b===9);
+
+        var Fname = "Devendra";
+        var Mname="Kumar";
+        var Lname="Thakur";
+        var result=Fname +" " +Mname+" "+Lname;
+        document.getElementById("demo8").innerHTML=
+        "Hello " + result +" " +b +", Are you fine?";
+        
+        var x=multiply(2,3);
+        function multiply(a,b)
+        {
+            return a*b;
+        }
+        document.getElementById("demo9").innerHTML=x;
+
+        var fruits=["Apple","Banana"];
+        document.getElementById("demo10").innerHTML=fruits[0]+" <br>"+fruits[1];
+        fruits.push("Cow");
+         document.getElementById("demo11").innerHTML=fruits[0]+" <br>"+fruits[1]+fruits[2];
+
+
+        //  document.getElementById("demo11").innerHTML=fruits[0]+" <br>"+fruits[1]+fruits[2]+fruits[3];
+        
+        
+        
+
+    </script>
+</body>
+
+</html>

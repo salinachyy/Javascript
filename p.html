@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Practice</title>
+
+    <script type="text/javascript">
+        let fullName = "Summit";
+        const age = 20;
+        var isSchool = true;
+
+        document.write(fullName + " " + age + " " + isSchool + "<br>");
+
+        function show_alert() {
+            alert("Do you want to save?");
+        }
+
+        function show_confirm() {
+            let result = confirm("Do you want to confirm?");
+
+            if (result) {
+                alert("You clicked OK");
+            } else {
+                alert("You clicked Cancel");
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <form>
+        <input type="button" value="Function Alert" onclick="show_alert();">
+        <input type="button" value="Function Confirm" onclick="show_confirm();">
+    </form>
+</body>
+</html>

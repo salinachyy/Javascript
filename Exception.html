@@ -1,0 +1,33 @@
+<html>
+    <head><title>Example of exception handling</title></head>
+    <body>
+        <p>Please input a number between 5 and 10:</p>
+        <input type="text"  id="demo">
+        <button type="button" onclick="myfunction()">Test Input</button>
+        <p id="message"></p>
+        <p id="message1"></p>
+
+        <script>
+            function myfunction()
+            {
+                const message=document.getElementById("message");
+                message.innerHTML="";
+                var x=document.getElementById("demo").value;
+                try{
+                   if(x=="") throw "is Empty";
+                   if(isNaN(x)) throw "not a number";
+                   if(x>10)throw "too high";
+                    if(x<5)throw "too low";
+                
+                } catch(err)
+                {
+                    message.innerHTML="input is "+err;
+                }finally{
+                    document.getElementById("message1").innerHTML="Operation Completed";
+                }
+                }
+            
+        </script>
+
+    </body>
+</html>

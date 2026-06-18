@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>Button</title>
+        <script type="text/javascript">
+            function show_confirm()
+            {
+                var r = confirm("I am an confirm box!");
+                if(r ==  true){
+                    document.write("You clicked Ok!");
+                }
+                else{
+                    document.write("You clicked Cancel!");
+                }
+            }
+        </script>
+    
+    </head>
+    <body>
+        <!-- <input type="Button" onclick='confirm("Do you want to save?")' Value="Direct Confirm"/><br><br> -->
+        <input type="Button" onclick="show_confirm()" Value="Function Confirm"/>
+    </body>
+</html>
